@@ -1,6 +1,6 @@
 # AIAPiModels 接入示例
 
-两篇面向开发者的接入教程与一个 OpenAI 兼容接口的最小 Python 示例。此目录是待发布的 GitHub 示例草稿；不含 API Key，也尚未使用真实 Key 进行端到端测试。
+两篇面向开发者的接入教程与一个 OpenAI 兼容接口的最小 Python 示例。本示例不含 API Key，也尚未使用真实 Key 进行端到端测试。
 
 ## 内容
 - [Claude Code 教程](claude-code.md)：当前终端配置、验证和恢复。
